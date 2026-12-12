@@ -1,0 +1,9 @@
+# Compiled Go binary
+gin-crud
+*.test
+*.out
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
